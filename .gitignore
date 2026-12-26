@@ -1,0 +1,24 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Source presentations and generated artifacts can contain private content
+*.ppt
+*.pptx
+*.pptm
+*.potx
+*.odp
+*.pdf
+inventory.json
+roles.json
+values.json
+*_结构树.json
+/scan/
+/output/
+/labeled/
+/filled/
+/preview/

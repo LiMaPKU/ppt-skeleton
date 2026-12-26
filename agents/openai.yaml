@@ -1,0 +1,13 @@
+interface:
+  display_name: PPT 骨架提取
+  short_description: 从 PowerPoint 提取可编辑的占位模板和可复用的页面结构树
+  default_prompt: 请使用 $ppt-skeleton 把这份 PPT 逐页提取成可编辑的骨架和 UI Tree 格式的 JSON，保留原有布局、分组和连线。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
